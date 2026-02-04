@@ -1,0 +1,154 @@
+/* ===============================
+   ROOT VARIABLES (THEME TOKENS)
+================================ */
+:root {
+  --bg: #0b0f0c;
+  --surface: rgba(255,255,255,0.06);
+  --muted: #ffffff;
+  --accent: #9fe3b5;
+  --primary-600: #2f6f4e;
+  --primary-900: #163022;
+  --card-radius: 14px;
+  --card-padding: 20px;
+
+  font-family: "Poppins", "Inter", system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+
+  background-color: var(--bg);
+  color: #ffffff;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Small utility classes */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.card-elevated {
+  background: var(--surface);
+  backdrop-filter: blur(12px);
+  border-radius: var(--card-radius);
+  padding: var(--card-padding);
+  box-shadow: 0 6px 30px rgba(3,6,4,0.55);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, var(--primary-600), var(--primary-900));
+  color: white;
+  font-weight: 600;
+}
+
+/* Ensure placeholders are visible on dark cards */
+input::placeholder,
+textarea::placeholder,
+select::placeholder {
+  color: rgba(255,255,255,0.85);
+  opacity: 1; /* override browser defaults */
+} 
+
+.small-muted { color: var(--muted); font-size: 13px; }
+
+.muted { color: rgba(255,255,255,0.75); }
+.error { color: #fca5a5; }
+
+/* ===============================
+   GLOBAL RESET
+================================ */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+/* ===============================
+   GLOBAL RESET
+================================ */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===============================
+   BODY (IMPORTANT FIX)
+================================ */
+body {
+  min-width: 320px;
+  min-height: 100vh;
+
+  /* ❌ REMOVE VITE CENTERING */
+  /* display: flex;
+     place-items: center; */
+
+  background: #0b0f0c;
+  color: #ffffff;
+}
+
+/* ===============================
+   LINKS
+================================ */
+a {
+  font-weight: 500;
+  color: #9fe3b5;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #b6f2c8;
+}
+
+/* ===============================
+   HEADINGS
+================================ */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* ===============================
+   BUTTON RESET (DO NOT OVERRIDE UI)
+================================ */
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+/* ===============================
+   LIGHT MODE SUPPORT
+================================ */
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #1f3d2b;
+    background-color: #ffffff;
+  }
+
+  body {
+    background: #ffffff;
+    color: #1f3d2b;
+  }
+
+  a {
+    color: #2f6f4e;
+  }
+
+  a:hover {
+    color: #1f3d2b;
+  }
+}

@@ -1,0 +1,91 @@
+.home-wrapper {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* NAVBAR */
+.home-wrapper .navbar {
+  height: 72px;
+  padding: 0 80px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.home-wrapper .logo {
+  font-size: 22px;
+  font-weight: 600;
+  color: #2f6f4e;
+}
+
+.home-wrapper .nav-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.home-wrapper .nav-links a {
+  text-decoration: none;
+  color: #222;
+  font-size: 14px;
+}
+
+.home-wrapper .nav-login {
+  padding: 8px 18px;
+  background: #1f3d2b;
+  color: #fff;
+  border-radius: 6px;
+}
+
+/* HERO */
+.home-wrapper .hero {
+  height: calc(100vh - 72px);
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0.6)
+    ),
+    url("/src/assets/leaves-bg.png");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+}
+
+.home-wrapper .hero-content {
+  max-width: 620px;
+  padding-left: 80px;
+}
+
+.home-wrapper .hero-content h1 {
+  font-size: 52px;
+  color: white;
+  margin-bottom: 18px;
+}
+
+.home-wrapper .hero-content p {
+  color: #d1d5db;
+  margin-bottom: 28px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+}
+
+.btn {
+  padding: 12px 22px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.btn.primary {
+  background: #1f3d2b;
+  color: white;
+}
+
+.btn.outline {
+  border: 1px solid white;
+  color: white;
+}

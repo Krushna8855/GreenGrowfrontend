@@ -1,0 +1,132 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", "Inter", sans-serif;
+}
+
+body {
+  overflow: hidden; /* 🔥 NO SCROLL */
+  background: #0b0f0c;
+}
+
+/* WRAPPER */
+.home-wrapper {
+  width: 100vw;
+  height: 100vh;
+}
+
+/* NAVBAR */
+.navbar {
+  height: 72px;
+  padding: 0 80px;
+  background: #ffffff;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 600;
+  color: #2f6f4e;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #222;
+  font-size: 14px;
+}
+
+.nav-login {
+  padding: 8px 18px;
+  background: #1f3d2b;
+  color: #fff !important;
+  border-radius: 6px;
+}
+
+/* HERO */
+.hero {
+  width: 100vw;
+  height: calc(100vh - 72px);
+
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0.6)
+    ),
+    url("/src/assets/leaves-bg.png");
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  align-items: center;
+}
+
+.hero-content {
+  max-width: 620px;
+  padding-left: 80px;
+}
+
+.hero-content h1 {
+  font-size: 52px;
+  line-height: 1.2;
+  color: #ffffff;
+  margin-bottom: 18px;
+}
+
+.hero-content p {
+  font-size: 15px;
+  color: #d1d5db;
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+
+/* BUTTONS */
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+}
+
+.btn {
+  padding: 12px 22px;
+  font-size: 14px;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.btn.primary {
+  background: #1f3d2b;
+  color: white;
+}
+
+.btn.outline {
+  border: 1px solid #ffffff;
+  color: white;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  body {
+    overflow: auto;
+  }
+
+  .navbar {
+    padding: 0 24px;
+  }
+
+  .hero-content {
+    padding-left: 24px;
+  }
+
+  .hero-content h1 {
+    font-size: 38px;
+  }
+}

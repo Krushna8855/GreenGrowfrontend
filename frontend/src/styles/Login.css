@@ -1,0 +1,202 @@
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", "Inter", "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+.login-page {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+}
+
+/* SIDE BACKGROUNDS */
+.bg {
+  flex: 1;
+  background-size: cover;
+  background-position: center;
+}
+
+/* WHITE LOGIN CARD */
+.login-card {
+  width: 480px;
+  background: rgba(255,255,255,0.04);
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-radius: 12px;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.6);
+}
+
+/* BRAND – Green Grow */
+.brand {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+
+/* TITLE */
+.login-card h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+/* SUBTITLE */
+.subtitle {
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: #6c757d;
+  margin-bottom: 26px;
+}
+
+/* GOOGLE LOGIN BUTTON */
+.google-btn {
+  width: 100%;
+  height: 44px;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+
+  gap: 10px;
+  padding-left: 16px;
+
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 8px;
+
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--muted);
+
+  cursor: pointer;
+  margin-bottom: 18px;
+}
+
+.google-btn img { width: 34px; height: 24px; display: block; }
+
+.google-btn:hover { background: rgba(255,255,255,0.09); }
+
+/* DIVIDER */
+.divider { width: 100%; font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 12px; }
+
+/* LABELS */
+label {
+  font-size: 12px;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+/* INPUTS */
+input {
+  width: 420px;
+  height: 38px;
+  border: 1px solid #4e7c65;
+  border-radius: 2px;
+  margin-bottom: 16px;
+  padding: 6px 10px;
+  font-size: 13px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #1f3d2b;
+}
+
+/* FORGOT PASSWORD */
+.forgot {
+  width: 420px;
+  text-align: right;
+  font-size: 12px;
+  margin-bottom: 22px;
+}
+
+.forgot a {
+  color: #2f6f4e;
+  text-decoration: none;
+}
+
+/* LABELS: ensure visible on dark or light cards */
+label {
+  font-size: 12px;
+  margin-bottom: 6px;
+  color: #fff; /* changed from #333 to white for contrast on dark card */
+}
+
+/* LOGIN BUTTON - stronger high-contrast version */
+.login-btn {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 15px;
+  font-weight: 700;
+  color: white;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #2f6f4e 0%, #1f3d2b 100%);
+  box-shadow: 0 8px 20px rgba(31,61,43,0.35);
+  border: 1px solid rgba(255,255,255,0.06);
+  cursor: pointer;
+  z-index: 3;
+  transition: transform .12s ease, box-shadow .12s ease, opacity .12s ease;
+}
+
+.login-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(31,61,43,0.45); }
+
+.login-btn:disabled { opacity: 0.6; cursor: not-allowed; transform: none; box-shadow: none; }
+
+/* Inline link-style button used in error messages */
+.link-btn {
+  background: transparent;
+  border: none;
+  color: #ffffff; /* default to white so it shows on dark card */
+  text-decoration: underline;
+  cursor: pointer;
+  font-weight: 600;
+  padding: 2px 6px;
+}
+
+/* make link visible on red error background by ensuring contrast */
+.error .link-btn { color: #fff; }
+
+
+/* REGISTER */
+.register {
+  width: 420px;
+  text-align: center;
+  font-size: 13px;
+  margin-top: 18px;
+}
+
+.register a {
+  color: #2f6f4e;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* MOBILE */
+@media (max-width: 900px) {
+  .bg {
+    display: none;
+  }
+
+  .login-card {
+    width: 100%;
+    padding: 40px;
+  }
+
+  input,
+  .google-btn,
+  .login-btn,
+  .divider,
+  .forgot,
+  .register {
+    width: 100%;
+  }
+}

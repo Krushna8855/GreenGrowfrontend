@@ -1,0 +1,23 @@
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
+  import { getAuth, signInWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-auth.js";
+
+ const firebaseConfig = {
+  apiKey: "AIzaSyAvPJ6LPjh226g09uP0Pxa_YNEk2QEyIBE",
+  authDomain: "greengrow-cc70e.firebaseapp.com",
+  projectId: "greengrow-cc70e",
+  storageBucket: "greengrow-cc70e.firebasestorage.app",
+  messagingSenderId: "253195940922",
+  appId: "1:253195940922:web:bbca0758bd70ab41767103",
+  measurementId: "G-TKKQ0XV2ZK"
+};
+  const app = initializeApp(firebaseConfig);
+  const auth = getAuth();
+
+  signInWithEmailAndPassword(auth, "Shauraj@gmail.com", "Test@123")
+    .then(async (user) => {
+      const token = await user.user.getIdToken();
+      console.log("YOUR ID TOKEN:", token);
+    })
+    .catch((err) => console.log("Login failed:", err.message));
+</script>
